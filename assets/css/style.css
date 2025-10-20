@@ -1,0 +1,423 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+}
+/*JAVASCRIPT*/
+.d-flex {
+    display: flex;
+}
+
+.d-inline-flex {
+    display: inline-flex;
+}
+
+/* Flex Direction */
+.flex-row {
+    flex-direction: row;
+}
+
+.flex-row-reverse {
+    flex-direction: row-reverse;
+}
+
+.flex-column {
+    flex-direction: column;
+}
+
+.flex-column-reverse {
+    flex-direction: column-reverse;
+}
+
+/* Flex Wrap */
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+.flex-nowrap {
+    flex-wrap: nowrap;
+}
+
+.flex-wrap-reverse {
+    flex-wrap: wrap-reverse;
+}
+
+/* Justify Content */
+.justify-content-start {
+    justify-content: flex-start;
+}
+
+.justify-content-end {
+    justify-content: flex-end;
+}
+
+.justify-content-center {
+    justify-content: center;
+}
+
+.justify-content-between {
+    justify-content: space-between;
+}
+
+.justify-content-around {
+    justify-content: space-around;
+}
+
+.justify-content-evenly {
+    justify-content: space-evenly;
+}
+
+/* Align Items */
+.align-items-start {
+    align-items: flex-start;
+}
+
+.align-items-end {
+    align-items: flex-end;
+}
+
+.align-items-center {
+    align-items: center;
+}
+
+.align-items-baseline {
+    align-items: baseline;
+}
+
+.align-items-stretch {
+    align-items: stretch;
+}
+
+/* Align Content */
+.align-content-start {
+    align-content: flex-start;
+}
+
+.align-content-end {
+    align-content: flex-end;
+}
+
+.align-content-center {
+    align-content: center;
+}
+
+.align-content-between {
+    align-content: space-between;
+}
+
+.align-content-around {
+    align-content: space-around;
+}
+
+.align-content-stretch {
+    align-content: stretch;
+}
+
+/* Align Self */
+.align-self-auto {
+    align-self: auto;
+}
+
+.align-self-start {
+    align-self: flex-start;
+}
+
+.align-self-end {
+    align-self: flex-end;
+}
+
+.align-self-center {
+    align-self: center;
+}
+
+.align-self-baseline {
+    align-self: baseline;
+}
+
+.align-self-stretch {
+    align-self: stretch;
+}
+
+/* Order */
+.order-first {
+    order: -1;
+}
+
+.order-last {
+    order: 13;
+}
+
+.order-0 {
+    order: 0;
+}
+
+.order-1 {
+    order: 1;
+}
+
+.order-2 {
+    order: 2;
+}
+
+.order-3 {
+    order: 3;
+}
+
+.order-4 {
+    order: 4;
+}
+
+.order-5 {
+    order: 5;
+}
+
+.order-6 {
+    order: 6;
+}
+
+.order-7 {
+    order: 7;
+}
+
+.order-8 {
+    order: 8;
+}
+
+.order-9 {
+    order: 9;
+}
+
+.order-10 {
+    order: 10;
+}
+
+.order-11 {
+    order: 11;
+}
+
+.order-12 {
+    order: 12;
+}
+
+/* Grow and Shrink */
+.flex-grow-0 {
+    flex-grow: 0;
+}
+
+.flex-grow-1 {
+    flex-grow: 1;
+}
+
+.flex-shrink-0 {
+    flex-shrink: 0;
+}
+
+.flex-shrink-1 {
+    flex-shrink: 1;
+}
+
+/*EIGEN*/
+/*widths*/
+.w-25{
+    width: 25%;
+}
+.w-35{
+    width: 35%;
+}
+.w-45{
+    width: 45%;
+}
+.w-50{
+    width: 50%;
+}
+.w-100{
+    width: 100%;
+}
+/*padding and margin*/
+.p-10{
+    padding: 10px 0;
+}
+.pleft-10{
+    padding-left: 10px;
+}
+.ptop-15{
+    padding-top: 15px;
+}
+.pbottom-15{
+    padding-bottom: 15px;
+}
+.pright-10{
+    padding-right: 10px;
+}
+.mbottom-10{
+    margin-bottom: 10px;
+}
+.mright-10{
+    margin-right: 10px;
+}
+/*components*/
+nav{
+   background-color: #0F1116;
+    padding: 10px 0;
+}
+nav ul{
+    list-style-type: none
+}
+main{
+   background-color: #0E0F12;
+}
+h1{
+    font-size: 45px;
+}
+h1, h2, h3{
+    color: white;
+}
+p{
+    color: gray;
+}
+figure{
+    height: 10px;
+    width: 10px;
+    background-color: deepskyblue;
+    border-radius: 50%;
+    margin-top: 5px;
+    margin-left: -4px;
+}
+footer{
+    padding: 35px 0;
+    background-color: #0E0F12;
+}
+/*id's*/
+header, #projecten, #diensten, #bouwen, #over, #contact{
+    padding: 50px 0;
+    border-bottom: 1px solid dimgray;
+}
+#lgt{
+    background-image: linear-gradient(90deg, #7aa2ff 0%, #6cf0c2 100%);
+    -webkit-background-clip: text;
+    color: transparent;
+    background-clip: text;
+}
+/*classes*/
+/*nav*/
+.nava{
+    color: white; text-decoration: none;
+}
+.nava:hover{
+    text-decoration: underline;
+    transition: 0.5s;
+}
+.title{
+    font-weight: bold;
+    color: mediumslateblue;
+}
+/*hero*/
+.wm{
+    width:1250px;
+    margin:0 auto;
+}
+.block{
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    background-image: linear-gradient(to right, mediumslateblue, lightseagreen);
+}
+
+.bbutton{
+    background-color: deepskyblue;
+    border: 1.5px solid transparent;
+    border-radius: 10px;
+    padding: 10px;
+}
+.bbutton:hover{
+    background-color: #0F1116;
+    color: white;
+    border: 1.5px solid lightgray;
+    transition: 0.5s;
+    border-radius: 10px;
+    padding: 10px;
+}
+.rbutton{
+    background-color: #0F1116;
+    color: white;
+    border: 1.5px solid lightgray;
+    border-radius: 10px;
+    padding: 10px;
+}
+.rbutton:hover{
+    color: black;
+    background-color: deepskyblue;
+    border: 1.5px solid transparent;
+    transition: 0.5s;
+    border-radius: 10px;
+    padding: 10px;
+}
+.tinybutton{
+    color: lightgray;
+    background: transparent;
+    border: 1.5px solid lightgray;
+    border-radius: 20px;
+    padding: 5px 10px;
+    margin-right: 5px;
+}
+
+/*projecten*/
+.tussentitel{
+    color: lightseagreen;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+.pin{
+    color: mediumseagreen;
+    border: 1px dotted mediumseagreen;
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+.pa{
+    background-color: #14161B;
+    border-radius: 10px;
+    padding: 15px;
+}
+.pa img{
+    max-width: 350px;
+    border-radius: 10px;
+}
+.pad{
+    background-color: #14161B;
+    border-radius: 10px;
+    padding: 25px 15px;
+}
+.bouwb{
+    border-left: 1px solid lightgray;
+}
+.design{
+    padding: 10px;
+    border-radius: 10px;
+    background: #14161B;
+    margin-right: 15px;
+}
+.design h3{
+    padding-bottom: 10px;
+}
+.design img{
+    border-radius: 10px;
+    max-width: 290px;
+}
+.contactfrom{
+    margin-top: 10px;
+    background-color: #14161B;
+    padding: 20px;
+    border-radius: 10px;
+}
+.formfield{
+    border: none;
+    border-radius: 5px;
+    background-color: #0E0F12;
+    padding: 10px;
+    margin: 10px 0;
+    color: white;
+}
+.formfield_text{
+    height: 100px;
+}
